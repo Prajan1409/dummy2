@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SEO Agent Analyzer — Demo Landing</title>
+    <meta name="description" content="A clean demo landing page with an intentional broken link to test SEO agents and link checkers.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="SEO Agent Analyzer — Demo Landing">
+    <meta property="og:description" content="Demo page with a purposeful broken link for SEO/link analysis.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="http://localhost/">
+    <meta property="og:image" content="">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SEO Agent Analyzer — Demo Landing">
+    <meta name="twitter:description" content="Demo page with a purposeful broken link for SEO/link analysis.">
+
+    <!-- JSON-LD Breadcrumbs (simple) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "http://localhost/"
+      }]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🔍</text></svg>">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="brand" aria-label="SEO Agent Analyzer Home">🔍 SEO Agent Analyzer</a>
+            <nav aria-label="Primary">
+                <ul class="nav">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <!-- Intentional broken link below for SEO/link checkers -->
+                    <li><a href="/this-page-does-not-exist" rel="nofollow">Broken Link</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="hero container" aria-labelledby="hero-title">
+            <div class="decorative-blobs" aria-hidden="true">
+                <span class="blob b1"></span>
+                <span class="blob b2"></span>
+                <span class="blob b3"></span>
+            </div>
+            <div class="hero-content">
+                <h1 id="hero-title">Analyze. Audit. Improve.</h1>
+                <p class="subtitle">A minimal demo page to validate your SEO agent's crawling, metadata parsing, and broken link detection.</p>
+                <div class="cta-group">
+                    <a class="btn btn-primary" href="#features">Explore Features</a>
+                    <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="logos container" aria-label="Trusted by">
+            <ul class="logo-row">
+                <li><span class="logo-badge">SearchLab</span></li>
+                <li><span class="logo-badge">Rankly</span></li>
+                <li><span class="logo-badge">CrawlKit</span></li>
+                <li><span class="logo-badge">LinkScan</span></li>
+                <li><span class="logo-badge">MetaPro</span></li>
+            </ul>
+        </section>
+
+        <section id="features" class="section container" aria-labelledby="features-title">
+            <h2 id="features-title">What your agent should see</h2>
+            <div class="grid">
+                <article class="card">
+                    <h3>Structured Meta</h3>
+                    <p>Page includes title, description, Open Graph, Twitter, and simple JSON-LD breadcrumbs.</p>
+                </article>
+                <article class="card">
+                    <h3>Accessible Markup</h3>
+                    <p>Semantic HTML, labeled sections, and good contrast for better usability and parsing.</p>
+                </article>
+                <article class="card">
+                    <h3>Intentional Broken Link</h3>
+                    <p>One link points to a non-existent path to verify your checker flags it correctly.</p>
+                </article>
+                <article class="card">
+                    <h3>Performance Friendly</h3>
+                    <p>No heavy assets; clean CSS; system-ready fonts loaded efficiently.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section container highlight" aria-labelledby="callout-title">
+            <h2 id="callout-title">Heads up for crawlers</h2>
+            <p>All internal links should resolve with 200, except the <strong>Broken Link</strong> in navigation which should return 404.</p>
+        </section>
+
+        <section class="section container testimonial" aria-labelledby="quote-title">
+            <h2 id="quote-title">What users say</h2>
+            <blockquote>
+                <p>“This demo made it effortless to validate my SEO agent’s link checker and metadata parsing.”</p>
+                <cite>— Alex, QA Engineer</cite>
+            </blockquote>
+        </section>
+
+        <section id="faq" class="section container" aria-labelledby="faq-title">
+            <h2 id="faq-title">FAQ</h2>
+            <details>
+                <summary>Why is there a broken link?</summary>
+                <p>It is purposely added so your SEO agent/link checker can detect and report it.</p>
+            </details>
+            <details>
+                <summary>Can I change the broken link path?</summary>
+                <p>Yes, edit the <code>href</code> of the “Broken Link” in the navigation.</p>
+            </details>
+        </section>
+
+        <section id="contact" class="section container" aria-labelledby="contact-title">
+            <h2 id="contact-title">Contact</h2>
+            <form class="contact-form" action="#" method="post" aria-describedby="contact-help">
+                <div class="field">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" placeholder="Jane Doe" required>
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="jane@example.com" required>
+                </div>
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Hello!" rows="4"></textarea>
+                </div>
+                <p id="contact-help" class="form-help">This form is a demo and won’t submit.</p>
+                <button class="btn btn-primary" type="submit" disabled>Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> SEO Agent Analyzer — Demo</p>
+            <a class="footer-link" href="#top">Back to top</a>
+        </div>
+    </footer>
+
+    <script>
+    (function(){
+        var y = new Date().getFullYear();
+        var el = document.getElementById('year');
+        if (el) el.textContent = y;
+    })();
+    </script>
+</body>
+</html>
+
+
